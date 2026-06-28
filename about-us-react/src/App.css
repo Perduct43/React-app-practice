@@ -1,0 +1,81 @@
+.container {
+    padding: 10px;
+}
+
+.Navlist  {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.Navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-bottom: 1px solid #807389;
+}
+
+.navlogo {
+    display: flex;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.About-text {
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Our-mission {
+    background-color: #2087CA;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    height: 250px;
+    padding: 50px;
+}
+
+.Our-vision {
+    position: relative;
+}
+
+.vision-img {
+    width: 100%;
+}
+
+.Vision-h1 {
+    position: absolute;
+    top: 300px;
+    left: 100px;
+    color: white;
+}
+
+.Vision-p {
+    position: absolute;
+    top: 300px;
+    left: 600px;
+    color: white;
+}
+
+.Our-values {
+    color: #4881A5;
+    display: flex;
+    justify-content: space-evenly;
+    height: 250px;
+    padding: 50px;
+}
+
+.Workers-img {
+    display: flex;               
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.Workers-img img {
+    height: 250px;
+    width: 250px;
+    object-fit: cover;                    
+}
