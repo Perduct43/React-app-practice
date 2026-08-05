@@ -1,5 +1,5 @@
 import './App.css'
-import Footer from './component/footer'
+import Footer from './component/Footer'
 import Game from './component/Game'
 import Hero from './component/Hero'
 import { Navbar } from './component/Navbar'

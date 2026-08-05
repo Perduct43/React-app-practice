@@ -1,0 +1,91 @@
+* {
+  padding: 5px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+}
+
+.main-img {
+  border-radius: 20px;
+  width: 550px;
+  height: 540px;
+  position: relative;
+  object-fit: cover;
+}
+
+.main-text {
+  font-size: 50px;
+  position: absolute;
+  color: white;
+  top: 150px;
+  left: 80px;
+}
+
+.sub-text {
+  position: absolute;
+  color: white;
+  top: 290px;
+  left: 80px;
+  font-size: 20px;
+}
+
+.inputs {
+  width: 400px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.terms-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.create-acc {
+  width: 400px;
+  height: 40px;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  background-color: #111111;
+  margin-top: 15px;
+}
+
+.divider {
+  width: 400px;
+  text-align: center;
+  margin: 15px 0;
+  color: #666;
+}
+
+.social-btn {
+  width: 400px;
+  height: 40px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.google-btn {
+  background-color: white;
+  border: 1px solid #ccc;
+  color: black;
+}
+
+.apple-btn {
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+.section-2 {
+  margin-left: 200px;
+}

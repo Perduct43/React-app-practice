@@ -1,0 +1,50 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.input-task {
+  width: 500px;
+  height: 40px;
+  border: 2px solid lightslategray;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-task:focus {
+  border-color: #0000FF;
+}
+
+.add-button {
+  height: 40px;
+  width: 100px;
+  background-color: lightblue;
+  border-radius: 8px;
+  margin-left: 20px;
+  border: none;
+}
+
+.delete {
+  color: red;
+  border: none;
+  background-color: white;
+  font-size: 40px;
+}
+
+.list li{
+  list-style-type: none;
+  font-size: 40px;
+}
+
+.list-container {
+  display: flex;
+  justify-content: space-between;
+  width: 650px;
+}

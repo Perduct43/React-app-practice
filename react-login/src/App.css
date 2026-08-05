@@ -1,0 +1,54 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.main-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 5px 5px 5px 5px rgb(181, 181, 181);
+  width: 800px;
+  height: 1300px;
+  border-radius: 5px;
+  border: none;
+}
+
+.inputs {
+  border: 1px solid black;
+  width: 300px;
+  height: 40px;
+  border-radius: 5px;
+}
+
+.first-row {
+  display: flex;
+  gap: 20px;
+}
+
+.adress-input {
+  width: 625px;
+  height: 100px;
+}
+
+.last-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.Sub-but {
+  margin-top: 50px;
+  color: white;
+  background-color: #2ecc71;
+  border: none;
+  height: 40px;
+  width: 650px;
+  border-radius: 8px;
+}

@@ -1,0 +1,59 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightgrey;
+  height: 100vh;
+}
+
+h1 {
+  color: black;
+  font-size: 36px;
+}
+
+input {
+  width: 300px;
+  height: 35px;
+  border: 2px solid grey;
+  border-radius: 6px;
+}
+
+button {
+  height: 40px;
+  width: 80px;
+  background-color: lightblue;
+  border-radius: 6px;
+  border: 1px solid black;
+  margin-left: 10px;
+}
+
+ul {
+  padding: 0;
+}
+
+.list-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 400px;
+  border-radius: 8px;
+  background-color: white;
+  border: 1px solid grey;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+li {
+  list-style: none;
+  font-size: 18px;
+  color: black;
+}
+
+.list-container button {
+  background-color: red;
+  width: 40px;
+  height: 30px;
+  color: white;
+  border-radius: 4px;
+  border: none;
+}
